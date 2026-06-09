@@ -1,0 +1,8 @@
+<component name="ArtifactManager">
+  <artifact type="jar" name="CAR-RENTAL-SYSTEM:jar">
+    <output-path>$PROJECT_DIR$/out/artifacts/CAR_RENTAL_SYSTEM_jar</output-path>
+    <root id="archive" name="CAR-RENTAL-SYSTEM.jar">
+      <element id="module-output" name="CAR-RENTAL-SYSTEM" />
+    </root>
+  </artifact>
+</component>
